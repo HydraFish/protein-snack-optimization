@@ -2,7 +2,7 @@
 
 A small algorithm comparison project: choose a subset of snack bars that maximizes **total protein** while keeping **total sugar at or below 15 g**. Each product can be selected at most once, so the task is a 0/1 knapsack problem.
 
-The repository implements three approaches to the same selection problem: brute force, dynamic programming, and simulated annealing. It was created for an ASA course project.
+The repository implements three approaches to the same selection problem: brute force, dynamic programming, and simulated annealing. It was created for an Data Structures and Algorithms Analysis course project.
 
 ## Problem and methods
 
